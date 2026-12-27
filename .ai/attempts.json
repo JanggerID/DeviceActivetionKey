@@ -1,0 +1,23 @@
+{
+  "G1:PRD": {
+    "count": 0,
+    "max": 2,
+    "diff_hashes": [],
+    "status": "OPEN",
+    "esc_id": null
+  },
+  "G1B:TECH_SPEC": {
+    "count": 0,
+    "max": 2,
+    "diff_hashes": [],
+    "status": "OPEN",
+    "esc_id": null
+  },
+  "G2:T-001": {
+    "count": 0,
+    "max": 2,
+    "diff_hashes": [],
+    "status": "OPEN",
+    "esc_id": null
+  }
+}
